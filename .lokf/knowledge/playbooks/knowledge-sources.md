@@ -98,7 +98,7 @@ exclusions:
     reason: The sidecar's git settings.
 generated:
   by: process:ktl-librarian
-  at: "2026-11-15T20:59:04Z"
+  at: "2027-01-02T12:28:57Z"
 status: draft
 verified:
   - by: process:ktl-librarian
@@ -117,13 +117,13 @@ Each concept derived from a file or folder of this repository names it by its pa
 | `project.justfile`, `.lokf/schema/nist-csf-v2.yaml`, `.lokf/justfile`, `.lokf/pyproject.toml`, the README's Knowledge Trust Ladder (KTL) section | the domain-schema section of `datasets/nist-csf-v2-linkml-schema` | re-read the `--root` list, the copy's notes, the `schema :=` line and the `[tool.lokf]` table |
 | `src/nist_csf_v2/schema/oscal-content/`, the NIST sections of `NOTICE` | `datasets/csf-catalog-copy`, the six `functions/`, `glossary/withdrawn-element` | re-read the catalog's metadata, its groups and their categories and subcategories, the status properties and the links; the upstream watch compares the blobs weekly |
 | `scripts/check_upstream_release.py`, `.github/scripts/` | `playbooks/update-upstream-pins`, `workflows/upstream-watch`, the pin paragraph of `references/cswp-29` | re-read the pins, the docstring and the issue title |
-| `README.md` (What it models, Influences, Mappings, Not modelled here), `docs/about.md`, `.linkmllint.yaml`, `CHANGELOG.md` | `explanations/scope-and-influences`, `explanations/element-names` | re-read each section and the lint comment |
+| `README.md` (What it models, Mappings, Not modelled here), `docs/about.md`, `.linkmllint.yaml`, `CHANGELOG.md`, `pyproject.toml` | `explanations/scope-and-influences`, `explanations/element-names` | re-read each section, the lint comment and the PyPI-naming comment |
 | `justfile`, `.linkml/generators.yaml`, `project/`, `src/nist_csf_v2/datamodel/`, `docs/schema/`, `docs/elements/`, `.pre-commit-config.yaml` | `datasets/generated-artefacts` | re-read the `gen-project`, `gen-doc` and `test` recipes and the `excludes`; re-list `project/*/` |
 | `tests/` | `datasets/test-data` | re-count `valid/` and `invalid/`; re-read the tests, the stubbed watch tests and the neighbours' checksums |
 | the Validating data section of `docs/index.md` | `playbooks/validate-data` | re-read the section |
 | `CONTRIBUTING.md`, the `lint`, `gen-project`, `gen-doc` and `test` recipes | `playbooks/regenerate-and-test` | confirm the setup, the checklist and the recipes |
 | `.releaserc.json`, `.github/scripts/changelog-release.mjs`, `CHANGELOG.md`, the Releasing section of `CONTRIBUTING.md` | `playbooks/release` | re-read the release rules, the commands and the baseline paragraph |
-| the nine files in `.github/workflows/` | the nine `workflows/` concepts | re-read each file's `on` keys, its jobs' permissions and environments, and the variables and secrets it reads |
+| the eleven files in `.github/workflows/` | the eleven `workflows/` concepts | re-read each file's `on` keys, its jobs' permissions and environments, and the variables and secrets it reads |
 | `.release/` | `workflows/semantic-release` | re-read `package.json` and the versions the lockfile pins |
 | `website/` | `services/documentation-site` | re-read `site.toml` and `website/README.md` |
 | `NOTICE`, `LICENSE`, the License section of `README.md` | `policies/license-and-attribution` | re-read each third-party entry |

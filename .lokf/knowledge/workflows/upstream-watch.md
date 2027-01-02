@@ -11,7 +11,7 @@ sources:
     title: the header comment, the on key and the jobs
 generated:
   by: process:ktl-librarian
-  at: "2026-10-29T21:41:10Z"
+  at: "2027-01-02T12:28:57Z"
 status: draft
 verified:
   - by: process:ktl-librarian
@@ -20,6 +20,6 @@ verified:
 
 # Upstream watch (upstream-watch.yaml)
 
-`.github/workflows/upstream-watch.yaml` is the workflow named "Upstream watch". It runs every Monday at 07:00 UTC and by hand, since nothing in a pull request can change what it checks.[^upstream-watch.yaml] Its one job, `csf-catalog`, reads the checkout and holds `issues: write`. It runs `scripts/check_upstream_release.py` on the runner's Python, and on a finding `.github/scripts/report-issue.sh` opens the issue titled "Upstream watch: NIST's CSF has changed" or comments on the open one. [Update the upstream pins](../playbooks/update-upstream-pins.md) says what each finding asks for.
+`.github/workflows/upstream-watch.yaml` is the workflow named "Upstream watch". It runs every Monday at 07:00 UTC and by hand, since nothing in a pull request can change what it checks.[^upstream-watch.yaml] Its one job, `csf-catalog`, reads the checkout and holds `issues: write` and `actions: read`, the second to check whether a source that did not answer also failed to answer the week before, since only two such weeks running fail the run. It runs `scripts/check_upstream_release.py` on the runner's Python, and on a finding `.github/scripts/report-issue.sh` opens the issue titled "Upstream watch: NIST's CSF has changed" or comments on the open one. [Update the upstream pins](../playbooks/update-upstream-pins.md) says what each finding asks for.
 
 [^upstream-watch.yaml]: .github/workflows/upstream-watch.yaml, the header comment, the on key and the jobs

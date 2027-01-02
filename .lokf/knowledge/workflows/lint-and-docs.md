@@ -11,7 +11,7 @@ sources:
     title: the header comment, the on key and the jobs
 generated:
   by: process:ktl-librarian
-  at: "2026-10-29T21:41:10Z"
+  at: "2027-01-02T12:28:57Z"
 status: draft
 verified:
   - by: process:ktl-librarian
@@ -25,6 +25,6 @@ verified:
 - `lint-scripts` runs ShellCheck over the tree;
 - `lint-workflows` runs actionlint;
 - `word-budgets` fails when `CONTRIBUTING.md` passes 1000 words or `SECURITY.md` 900;
-- `validate-markdown` runs markdownlint under `.markdownlint-cli2.jsonc`, lychee under `lychee.toml` with this repository's links on `main` remapped to the checkout, and codespell over every tracked Markdown file.
+- `validate-markdown` runs markdownlint under `.markdownlint-cli2.jsonc`; lychee under `lychee.toml`, with this repository's links on `main` remapped to the checkout, checked a second time a minute later, and failing only when that second pass still finds a broken link other than a `raw.githubusercontent.com` 503; and codespell over every tracked Markdown file.
 
 [^lint-and-docs.yaml]: .github/workflows/lint-and-docs.yaml, the header comment, the on key and the jobs

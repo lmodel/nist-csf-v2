@@ -11,13 +11,13 @@ sources:
     title: the header comment, the on key and the jobs
 generated:
   by: process:ktl-librarian
-  at: "2026-11-15T03:07:39Z"
+  at: "2027-01-02T12:28:57Z"
 status: draft
 ---
 
 # Knowledge website (knowledge-website.yaml)
 
-`.github/workflows/knowledge-website.yaml` is the workflow named "Knowledge website", which the ktl-website skill installed. It runs on a push to the default branch and on a pull request, each when it touches one of the site's sources, every Monday at 05:23 UTC, and by hand. The sources are `website/`, `.lokf/`, `knowledge_bundle/`, the README, `docs/`, `.assets/`, the changelog, `.linkml/`, `src/*/schema/`, this workflow and `knowledge-federation.yaml`.[^knowledge-website.yaml] Its `build` job runs under a read-only token. It:
+`.github/workflows/knowledge-website.yaml` is the workflow named "Knowledge website", which the ktl-website skill installed. It runs on a push to the default branch and on a pull request, each when it touches one of the site's sources, every Monday at 05:23 UTC, and by hand. The sources are `website/`, `ktl-website/`, `.lokf/`, `knowledge_bundle/`, the README, `SPEC.md`, `docs/`, `.assets/`, the changelog, `.linkml/`, `src/*/schema/`, any `exhibit.json`, this workflow and `knowledge-federation.yaml`.[^knowledge-website.yaml] Its `build` job runs under a read-only token. It:
 
 - checks the repository out with its full history, since the health page's "a source moved" lines come from git;
 - sets up uv;
