@@ -1,5 +1,20 @@
 # Change Log
 
+## 2027-01-02
+
+* **Changed**: README dropped the Influences section this concept rested on, so the lmodel/slsa claim now rests on `pyproject.toml`'s PyPI-naming comment instead, and the changelog footnote now names the 0.1.0 release rather than Unreleased, where that content no longer sits.
+* **Changed**: `.github/dependabot.yml` now carries five update entries, not four, and the website's is a uv ecosystem, not npm.
+* **Changed**: the source map drops README's removed Influences section, adds `pyproject.toml`, and now counts eleven files in `.github/workflows/` since `codeql.yml` and `scorecard.yml` each got a concept.
+* **Changed**: knowledge-registrar.yaml runs at 06:17 UTC, not 06:00, its validate job now also checks run records, and its provenance job gained a second signature check against keys on file.
+* **Changed**: knowledge-website.yaml's trigger paths also name `ktl-website/`, `SPEC.md` and `exhibit.json`.
+* **Changed**: lint-and-docs.yaml's link check now retries once a minute later and tolerates a raw.githubusercontent.com 503 on the retry.
+* **Changed**: upstream-watch.yaml now fails only when a source fails to answer two weeks running, not on the first unanswered week.
+* **Rewrite**: knowledge-librarian.yaml now runs daily rather than weekly, installs the skill from the pinned `ktl` package rather than a `TRUST_LADDER_SKILLS_REF`/SHA pair that no longer exists in the file, and has grown an `apply` job and a `record`/`keep` run-record pair this concept never described.
+* **Rewrite**: knowledge-release.yaml has two jobs, `pack` and `attach`, not `release` and `pack`, and now also packs an evidence table and a build-provenance attestation this concept never described.
+* **Rewrite**: knowledge-sync.yaml runs daily, not weekly, its four jobs are `earlier`, `sync`, `lock` and `publish` rather than `earlier`, `sync`, `publish` and a `review` job gated by an environment that no longer exists, and a workflow-file change is now held as an artifact instead of pushed.
+* **Added**: CodeQL (codeql.yml), a workflow file the bundle named in its source map but had given no concept of its own.
+* **Added**: Scorecard (scorecard.yml), a workflow file the bundle named in its source map but had given no concept of its own.
+
 ## 2026-11-15
 
 * **Changed**: sources and text follow the move of `.github/release` to `.release`.
